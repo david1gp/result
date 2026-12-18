@@ -6,7 +6,7 @@ export function resultTryParsingFetchErr(op: string, text: string, statusCode: n
   const op2 = "resultTryParsingFetchErr"
   const parsingErr = a.safeParse(resultErrSchemaFromJsonString, text)
   if (!parsingErr.success) {
-    const e = createError(op + "." + op2, responseStatusText, text)
+    const e = createError(`${op}.${op2}`, responseStatusText, text)
     e.statusCode = statusCode
     return e
   }
