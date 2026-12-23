@@ -7,10 +7,7 @@ export type { PromiseResult } from "./PromiseResult.js"
 export type { Result } from "./Result.js"
 export type { ResultErr } from "./ResultErr.js"
 export type { ResultOk } from "./ResultOk.js"
-export {
-  resultErrSchema,
-  resultErrSchemaFromJsonString,
-} from "./resultErrSchema.js"
+export { resultErrSchema, resultErrSchemaFromJsonString } from "./resultErrSchema.js"
 export { resultGetOrElse } from "./resultGetOrElse.js"
 export { resultHasData } from "./resultHasData.js"
 export { resultHasErrorMessage } from "./resultHasErrorMessage.js"
